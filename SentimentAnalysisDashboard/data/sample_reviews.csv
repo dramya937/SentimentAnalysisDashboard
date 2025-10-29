@@ -1,0 +1,9 @@
+id,user,review,timestamp
+1,alice,"I love this product! It's fantastic and works great.",2025-10-25
+2,bob,"Terrible experience — the item arrived broken and support was unhelpful.",2025-10-24
+3,carol,"Okay product. Does the job but nothing special.",2025-10-23
+4,dave,"Excellent quality, I'm very satisfied and happy.",2025-10-22
+5,ellen,"Worst purchase ever. I'm disappointed and angry.",2025-10-21
+6,frank,"Nice design, good value for money.",2025-10-20
+7,grace,"Had some issues but customer support fixed them — pleased now.",2025-10-19
+8,henry,"Not good, product broke after a week.",2025-10-18
